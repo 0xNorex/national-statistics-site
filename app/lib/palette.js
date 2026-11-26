@@ -1,0 +1,16 @@
+export const palette = {
+ink: "#17233b",
+indigo: "#3d4ea8",
+teal: "#0f8b8d",
+amber: "#d99a2b",
+rose: "#c2556b",
+violet: "#7a5aa8",
+sky: "#3d8fbf",
+lime: "#6f9e3c",
+clay: "#b4653f",
+slate: "#5d6b7a",
+stone: "#9aa5b1",
+line: "#e3e0d7",
+grid: "#e8e6df",
+muted: "#6e7480",
+};

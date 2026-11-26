@@ -1,0 +1,56 @@
+export const labourSeries = [
+{ year: 2019, labourForce: 69.12, employed: 67.50, unemployed: 1.62, rate: 2.4, participation: 62.1 },
+{ year: 2020, labourForce: 69.02, employed: 67.10, unemployed: 1.92, rate: 2.8, participation: 62.0 },
+{ year: 2021, labourForce: 69.07, employed: 67.13, unemployed: 1.95, rate: 2.8, participation: 62.1 },
+{ year: 2022, labourForce: 69.02, employed: 67.23, unemployed: 1.79, rate: 2.6, participation: 62.5 },
+{ year: 2023, labourForce: 69.25, employed: 67.47, unemployed: 1.78, rate: 2.6, participation: 63.0 },
+{ year: 2024, labourForce: 69.57, employed: 67.81, unemployed: 1.76, rate: 2.5, participation: 63.3 },
+];
+export const wages = [
+{ year: 2019, nominal: 322.2, realIndex: 101.2, nominalIndex: 101.2 },
+{ year: 2020, nominal: 318.4, realIndex: 100.0, nominalIndex: 100.0 },
+{ year: 2021, nominal: 319.5, realIndex: 100.6, nominalIndex: 100.3 },
+{ year: 2022, nominal: 325.9, realIndex: 99.6, nominalIndex: 102.3 },
+{ year: 2023, nominal: 332.1, realIndex: 97.1, nominalIndex: 103.5 },
+{ year: 2024, nominal: 348.4, realIndex: 99.3, nominalIndex: 109.4 },
+{ year: 2025, nominal: 355.9, realIndex: 98.0, nominalIndex: 111.7 },
+];
+export const employmentByIndustry = [
+{ name: "Manufacturing", value: 10.46, share: 15.4 },
+{ name: "Wholesale & retail", value: 10.45, share: 15.4 },
+{ name: "Health & social care", value: 9.22, share: 13.6 },
+{ name: "Construction", value: 4.77, share: 7.0 },
+{ name: "Other services", value: 4.66, share: 6.9 },
+{ name: "Accommodation & food", value: 4.07, share: 6.0 },
+{ name: "Transport & postal", value: 3.49, share: 5.1 },
+{ name: "Professional & technical", value: 3.45, share: 5.1 },
+{ name: "Information & comms", value: 2.92, share: 4.3 },
+{ name: "Education", value: 2.63, share: 3.9 },
+{ name: "Public administration", value: 2.54, share: 3.7 },
+{ name: "Finance & insurance", value: 2.30, share: 3.4 },
+{ name: "Real estate", value: 1.94, share: 2.9 },
+{ name: "Primary industry", value: 1.40, share: 2.1 },
+];
+export const employmentChanges = [
+{ name: "Information & comms", change: 0.14, note: "Semiconductors, software and digital services" },
+{ name: "Health & social care", change: 0.12, note: "Ageing population lifts care demand" },
+{ name: "Accommodation & food", change: 0.09, note: "Inbound tourism recovery" },
+{ name: "Manufacturing", change: -0.09, note: "Autos and electronics shed jobs" },
+{ name: "Agriculture & forestry", change: -0.07, note: "Farmer retirements outpace successors" },
+{ name: "Construction", change: -0.06, note: "Capex strong but labour supply tight" },
+];
+export const unemploymentHistory = [
+{ year: 2002, rate: 5.4 },
+{ year: 2005, rate: 4.4 },
+{ year: 2008, rate: 4.0 },
+{ year: 2009, rate: 5.1 },
+{ year: 2012, rate: 4.3 },
+{ year: 2015, rate: 3.4 },
+{ year: 2018, rate: 2.4 },
+{ year: 2019, rate: 2.4 },
+{ year: 2020, rate: 2.8 },
+{ year: 2021, rate: 2.8 },
+{ year: 2022, rate: 2.6 },
+{ year: 2023, rate: 2.6 },
+{ year: 2024, rate: 2.5 },
+];

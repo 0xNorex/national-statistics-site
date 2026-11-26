@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Japan in Numbers — National statistics portal</title>
+    <meta
+      name="description"
+      content="A readable national statistics portal for Japan: population, GDP, employment, prices, trade and all 47 prefectures, built from official sources."
+    />
+    <meta name="theme-color" content="#f7f5ef" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b23a48'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='white' text-anchor='middle'%3E%E6%97%A5%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#app">Skip to content</a>
+    <div class="topline" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#/overview">
+          <span class="brand-mark" aria-hidden="true">日</span>
+          <span class="brand-copy">
+            <strong>Japan in Numbers</strong>
+            <small>National statistics portal</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="#/overview" data-nav="overview">Overview</a>
+          <a href="#/population" data-nav="population">Population</a>
+          <a href="#/economy" data-nav="economy">Economy</a>
+          <a href="#/employment" data-nav="employment">Employment</a>
+          <a href="#/prices" data-nav="prices">Prices</a>
+          <a href="#/trade" data-nav="trade">Trade</a>
+          <a href="#/regions" data-nav="regions">Regions</a>
+        </nav>
+        <div class="header-meta"><span class="live-dot"></span>2026 edition</div>
+      </div>
+    </header>
+
+    <main id="app" class="wrap" tabindex="-1"></main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <h4>Japan in Numbers</h4>
+            <p>
+              A single, readable view of Japan's population, economy, labour market, prices, trade and regions.
+              Every figure is a published official statistic or a simple derivation of one — compiled by hand,
+              with no trackers and no runtime data calls.
+            </p>
+            <p class="mt-12"><span class="badge badge-slate">2026 edition</span> <span class="badge badge-slate">Data through 2025</span></p>
+          </div>
+          <div>
+            <h4>Sections</h4>
+            <ul>
+              <li><a href="#/overview">Overview</a></li>
+              <li><a href="#/population">Population</a></li>
+              <li><a href="#/economy">Economy</a></li>
+              <li><a href="#/employment">Employment</a></li>
+              <li><a href="#/prices">Prices</a></li>
+              <li><a href="#/trade">Trade</a></li>
+              <li><a href="#/regions">Regions</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Primary sources</h4>
+            <ul>
+              <li><a href="https://www.stat.go.jp/english/data/jinsui/" target="_blank" rel="noopener">Statistics Bureau — Population</a></li>
+              <li><a href="https://www.esri.cao.go.jp/en/sna/menu.html" target="_blank" rel="noopener">Cabinet Office — National Accounts</a></li>
+              <li><a href="https://www.stat.go.jp/english/data/roudou/" target="_blank" rel="noopener">Statistics Bureau — Labour Force Survey</a></li>
+              <li><a href="https://www.stat.go.jp/english/data/cpi/" target="_blank" rel="noopener">Statistics Bureau — Consumer Price Index</a></li>
+              <li><a href="https://www.customs.go.jp/toukei/info/index_e.htm" target="_blank" rel="noopener">Ministry of Finance — Trade Statistics</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Compiled from public statistics. Figures may be revised by the publishing agency.</span>
+          <span>Built for the make.fun national statistics competition.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
